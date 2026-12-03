@@ -2,7 +2,19 @@
 
 A porous layer needs a connected route through its pores to carry fluid across it. Knowing which routes survive the loss of a few pores would say more than knowing the fraction of the layer that is empty. This project asks how much of that connectivity can go undetected by an idealized scan. The number of disjoint routes measures resilience to local blockage in this grid model. Actual permeability also depends on pore size, shape and other physics. A study of Berea sandstone illustrates why connectivity matters when assessing reconstructions. [Sandstone reconstruction study](https://www.sciencedirect.com/science/article/abs/pii/S0378437198006074)
 
-## The strict-majority conjecture is true
+## What exactly is the claim?
+
+Two binary pore maps can have identical open-pixel counts on every row, column and diagonal in both directions, even when one has no left-to-right passage and the other has more disjoint passages than half its width. Passages use edge-sharing open pixels and disjoint passages share no pixels. The project proves this first happens at side length seven and that the fraction of the width hidden this way approaches one as the side length grows.
+
+## Who could use the answer?
+
+Researchers reconstructing porous materials from a few X-ray views can use the paired maps to test software that reports through-paths. A program that infers a unique connectivity answer from these four scans must give the wrong answer on at least one map.
+
+## What could a stranger do today to test it?
+
+Use the two 7 × 7 grids below. Count the open pixels along the 40 scan lines in each grid, trace the four numbered paths on the left, then follow the closed X barrier from top to bottom on the right. That checks the existence claim with pencil and paper. Minimality at seven and the limit for large grids have separate arguments below.
+
+## The strict-majority proof
 
 Represent a sheet by an n-by-n binary grid. Open pixels share a passage when they meet along an edge. A scan records the count of open pixels on **every individual line** in each of four directions, along rows, columns, rising diagonals and falling diagonals. Two sheets match if every corresponding count agrees.
 

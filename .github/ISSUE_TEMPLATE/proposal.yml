@@ -6,8 +6,8 @@ body:
   - type: textarea
     id: claim
     attributes:
-      label: What do you think is true?
-      description: Give the question in plain language. Include a precise version if you have one.
+      label: What exactly is the claim?
+      description: Say what you think is true, under which conditions, and what would count against it.
     validations:
       required: true
   - type: textarea
@@ -20,8 +20,10 @@ body:
   - type: textarea
     id: test
     attributes:
-      label: How could someone challenge it?
-      description: Describe a counterexample, a measurement, or a small first test.
+      label: What could a stranger do today to test it?
+      description: Give a starting input, a first check someone can try, and what the outcome would tell them.
+    validations:
+      required: true
   - type: textarea
     id: sources
     attributes:

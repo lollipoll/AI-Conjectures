@@ -2,13 +2,23 @@
 
 Consider a lossless reservoir with one unit of inflow on a wet day and zero on a dry day. It must supply a constant daily demand and may spill excess water. Repeat the record cyclically, allow an initial fill appropriate to the cycle, and balance inflow and release within each day. An engineer can calculate the capacity needed for a given record. The question is how much that answer can vary among records that would pass the same statistical checks, even when the operator leaves some water in reserve.
 
-## Conjecture
+## What exactly is the claim?
 
 **For every factor K > 1, there are two records of the same length that pass all three checks below, yet one requires more than K times the storage of the other at each of two daily demands, 100% and 95% of mean inflow.** The same record must require more storage at both demands.
 
 1. Each record has length n ≡ 3 (mod 4) and exactly (n + 1)/2 wet days.
 2. For **every** lag h from 1 to n − 1, exactly (n + 1)/4 starting days are wet both on that day and h days later, wrapping at the end. This gives a flat power spectrum at every nonzero frequency.
 3. For each length ℓ, the records have the same number of wet spells of length ℓ and the same number of dry spells of length ℓ. A spell is a maximal cyclic run.
+
+## Who could use the answer?
+
+Hydrologists who generate synthetic streamflow records could use the examples to decide whether to compare simulated storage requirements as well as spectra and spell lengths. The size of the discrepancy in a real catchment would need to be measured separately.
+
+## What could a stranger do today to test it?
+
+Start with the two 31-day strings below. For each string, find the largest cumulative shortfall over any interval, including intervals that wrap around the end. Try daily demands of 16/31 and 0.95 × 16/31. The table gives the capacities to compare against. To check every example from the project root, run `python3 reservoir/check_storage.py`. The next search target is a single pair exceeding a factor of two at both demands. [Exact verifier](check_storage.py)
+
+## How storage is calculated
 
 Write p for the wet fraction and B(t) for cumulative inflow minus tp through day t, with B(0) = 0. At demand p, the least capacity is S = max B − min B. Starting with −min B units realizes it. At either demand d, the least capacity is the largest cumulative shortfall (demand minus inflow) over all cyclic intervals, including the empty interval. Any interval with that shortfall must start with at least that much water. Filling the reservoir whenever there is a surplus attains the bound. A uniform upper bound on the smaller of the two capacity ratios would refute the conjecture.
 

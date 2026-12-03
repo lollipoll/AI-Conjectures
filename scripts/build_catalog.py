@@ -14,6 +14,11 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
 REPO = "https://github.com/lollipoll/AI-Conjectures"
 ASSETS = ROOT / "site"
+ENTRY_QUESTIONS = (
+    "What exactly is the claim?",
+    "Who could use the answer?",
+    "What could a stranger do today to test it?",
+)
 
 
 def load_catalog():
@@ -95,8 +100,34 @@ def local_url(target, source, output, pages):
     return urlunsplit(("", "", path, url.query, url.fragment))
 
 
+def check_entry_questions(source, tokens):
+    answers = {}
+    active = None
+    for i, token in enumerate(tokens):
+        if token.type == "heading_open" and token.level == 0 and token.tag in ("h1", "h2"):
+            title = tokens[i + 1].content
+            active = title if token.tag == "h2" and title in ENTRY_QUESTIONS else None
+            if active:
+                if active in answers:
+                    raise ValueError(f"{source}: repeated question '{active}'")
+                answers[active] = False
+        elif active and token.type in ("inline", "code_block", "fence"):
+            if tokens[i - 1].type != "heading_open":
+                content = re.sub(r"<!--.*?-->", "", token.content, flags=re.DOTALL)
+                if content.strip():
+                    answers[active] = True
+    for question in ENTRY_QUESTIONS:
+        if question not in answers:
+            raise ValueError(f"{source}: missing heading '## {question}'")
+        if not answers[question]:
+            raise ValueError(f"{source}: missing answer under '## {question}'")
+
+
 def render_note(source, output, pages, md):
     tokens = md.parse((ROOT / source).read_text())
+    entry = pages[source][1]
+    if entry and source == Path(entry["directory"]) / "README.md":
+        check_entry_questions(source, tokens)
     for token in tokens:
         for inline in token.children or ():
             for field in ("href", "src"):

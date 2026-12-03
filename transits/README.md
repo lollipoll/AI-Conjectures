@@ -2,7 +2,7 @@
 
 Suppose a star has two well-measured transiting planets and a third candidate with a trial orbital period between theirs. A search through the star's brightness measurements has to choose how wide a dip to look for. Can the outer two durations tell us when a single search width is a reasonable bet?
 
-## Conjecture
+## What exactly is the claim?
 
 For a planet with period P in days and transit duration D in hours, write u = D/P^(1/3). The cube-root scaling comes from the speed of a planet in a circular orbit around the same star. Its transit duration also depends on where its path crosses the stellar disk and on orbital eccentricity. Studies of duration ratios have used these effects to infer orbital inclinations. We use the agreement of two neighbors to decide when to issue a prediction for an individual target. [Fabrycky et al., §5](https://arxiv.org/abs/1202.6328)
 
@@ -10,7 +10,13 @@ Take three consecutive detected candidates around a star in orbital-period order
 
 **In the population of well-measured TESS triples defined below, the neighbors will agree often enough to issue predictions for at least one-third of eligible triples. Among the predictions issued, at least 80% will have predicted/measured duration between 0.81 and 1/0.81.** For each rate, average within each contributing host and then give those hosts equal weight. The first threshold matters because a rule that almost always abstains would help few observers.
 
-The accuracy threshold has a physical interpretation. For two centered rectangular dips in white noise, a filter using width W for a signal of duration D retains a fraction √(min(W,D)/max(W,D)) of the correctly matched signal-to-noise ratio. The proposed interval retains at least 90%. A separate injection test in real brightness measurements would be needed to establish actual detection efficiency. Search pipelines already use duration priors based on stellar and orbital properties. [Robnik et al., transit-duration prior](https://arxiv.org/abs/2601.07465)
+## Who could use the answer?
+
+Astronomers searching a star's brightness measurements for a third transit could use the two known neighbors to choose a search width at a trial period. For two centered rectangular dips in white noise, a filter using width W for a signal of duration D retains a fraction √(min(W,D)/max(W,D)) of the correctly matched signal-to-noise ratio. The proposed interval retains at least 90%. A separate injection test in real brightness measurements would be needed to establish actual detection efficiency. Search pipelines already use duration priors based on stellar and orbital properties. [Robnik et al., transit-duration prior](https://arxiv.org/abs/2601.07465)
+
+## What could a stranger do today to test it?
+
+Run `python3 transits/check_durations.py` from the repository root using the bundled table. Check how many eligible triples receive a prediction and, among those, how often the middle duration falls inside the stated interval. Both eligible TESS triples missed the agreement threshold, so their accuracy is still unknown. To test accuracy independently, record predictions for additional TESS triples before revealing their fitted middle durations. [Bundled measurements](pilot-triples.csv) · [Scoring script](check_durations.py)
 
 ## What the catalogs show
 

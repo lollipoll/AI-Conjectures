@@ -12,6 +12,8 @@ For a result you can check by eye, follow the four numbered paths through the 7 
 
 Choose a question to read its research record. Choose its **thread** to ask a question, post a counterexample, link earlier work, or record a review. Anyone can read. A free GitHub account lets you comment from the web.
 
+Every record answers three questions up front. **What exactly is the claim? Who could use the answer? What could a stranger do today to test it?** Start a new entry from the [conjecture template](templates/conjecture.md).
+
 <!-- catalog:start -->
 
 | ID | Question | Research status | Review | Join in |

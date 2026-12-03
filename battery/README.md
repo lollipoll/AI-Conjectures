@@ -2,9 +2,21 @@
 
 **Status:** Open empirical conjecture. A first comparison of public measurements found too little overlap to estimate the proposed effect.
 
-**Claim.** Fix a commercial cell design, two different aging histories, and three future usage schedules. Compare groups from the two histories with matched present capacity and electrochemical impedance spectra, measured at the same temperature and state of charge. Under each schedule, their mean remaining capacities after 200 additional cycles will differ by at most five percentage points. For this project, express capacity as a percentage of the design's rated capacity. The 200 cycles and five points are proposed targets.
+## What exactly is the claim?
 
-A reliable group difference exceeding five points under any one schedule would refute this claim for the chosen design and histories. Before a confirmatory test, specify the three schedules and the range of histories, calibrate matching tolerances with repeated instrument readings, and define the outcome for cells that fail early. Use replicate cells from each history in each schedule, with random assignment after matching. Estimate uncertainty in each group difference and account for testing three schedules. A decision this could inform is whether a second-life battery buyer needs the cell's use history in addition to the tests they can perform today.
+Fix a commercial cell design, two different aging histories, and three future usage schedules. Compare groups from the two histories with matched present capacity and electrochemical impedance spectra, measured at the same temperature and state of charge. Under each schedule, their mean remaining capacities after 200 additional cycles will differ by at most five percentage points. For this project, express capacity as a percentage of the design's rated capacity. The 200 cycles and five points are proposed targets.
+
+A reliable group difference exceeding five points under any one schedule would refute this claim for the chosen design and histories.
+
+## Who could use the answer?
+
+A buyer sorting used cells for stationary storage could use the answer to decide whether to request first-life records before grouping cells that look alike on today's electrical tests.
+
+## What could a stranger do today to test it?
+
+Download Zhang and colleagues' two ZIP files and repeat the screen below. Check how many of the 20 comparable pairs meet both baseline matching limits before looking at future capacity. The reported count is zero. Finding eligible pairs with recorded outcomes is the first hurdle for an archive-based test. [Data archive](https://doi.org/10.5281/zenodo.3633835) · [Screening script](screen_pairs.py)
+
+For a confirmatory test, specify the three schedules and the range of histories, calibrate matching tolerances with repeated instrument readings, and define the outcome for cells that fail early. Use replicate cells from each history in each schedule, with random assignment after matching. Estimate uncertainty in each group difference and account for testing three schedules.
 
 ## What the available experiments can tell us
 
