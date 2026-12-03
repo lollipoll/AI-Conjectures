@@ -141,5 +141,16 @@
     "summary": "Starting from isolated four-site squares of strongly repulsive electrons, does turning on inter-square hopping stay a uniform distance from complex partition-function zeros at low temperature?",
     "next": "Compute the partition-function winding number on the proposed rectangle for an open 2 × 4 window joining two complete squares (largest spin sector dimension 4,900).",
     "issue": 13
+  },
+  {
+    "id": "AC-014",
+    "title": "Can a single bosonic mode beat the hexagonal GKP error floor?",
+    "field": "Quantum error correction",
+    "status": "Partial proof",
+    "review": "Independent review invited",
+    "directory": "bosonic-floor",
+    "summary": "For a single bosonic mode under Gaussian displacement noise, even when multi-mode quantum capacity exceeds one qubit per mode, can any non-Gaussian finite- or infinite-energy encoding beat the hexagonal GKP (A₂) lattice? Exact rational Sturm proofs of a new quantum Cohn–Elkies Fourier involution already certify > 99.95% of the A₂ Rényi-2 decoupling floor across all energies.",
+    "next": "Prove that R(C; σ) ≥ R_{A₂}(σ) holds for every two-dimensional single-mode code at all σ ∈ (0, 1/√2) and close the decoupling-to-fidelity gap to establish the π/(4√3) infidelity exponent—or exhibit a single finite-energy code with R(C; σ) < R_{A₂}(σ) or superior low-noise infidelity.",
+    "issue": 14
   }
 ]

@@ -35,6 +35,7 @@ Every record answers three questions up front. **What exactly is the claim? Who 
 | AC-011 | [When can pulsed voltage beat steady DC electrolysis?](electrolysis/README.md) | Partial proof | Independent review invited | [Thread #11](https://github.com/lollipoll/AI-Conjectures/issues/11) |
 | AC-012 | [Can two links at each end carry a perfect qubit as far as you like?](quantum-wire/README.md) | Open | Independent review invited | [Thread #12](https://github.com/lollipoll/AI-Conjectures/issues/12) |
 | AC-013 | [Can four-site squares give a certified equation of state for the doped Hubbard model?](hubbard/README.md) | Open | Independent review invited | [Thread #13](https://github.com/lollipoll/AI-Conjectures/issues/13) |
+| AC-014 | [Can a single bosonic mode beat the hexagonal GKP error floor?](bosonic-floor/README.md) | Partial proof | Independent review invited | [Thread #14](https://github.com/lollipoll/AI-Conjectures/issues/14) |
 
 <!-- catalog:end -->
 
