@@ -1,0 +1,36 @@
+{
+  "cells_with_aligned_baseline": {
+    "25": [
+      "25C01",
+      "25C04",
+      "25C05",
+      "25C06",
+      "25C07",
+      "25C08"
+    ],
+    "50": [
+      "25C01",
+      "25C05",
+      "25C06",
+      "25C07"
+    ]
+  },
+  "distinct_ordered_pairs_considered": 56,
+  "pairs_with_aligned_baselines": 20,
+  "pairs_with_aligned_baselines_and_200_cycle_follow_up": 9,
+  "pairs_with_capacity_gap_at_most_1_pp": 1,
+  "capacity_matches_with_200_cycle_follow_up": 0,
+  "capacity_matches_with_spectrum_gap_at_most_5_pct": 0,
+  "joint_matches_with_200_cycle_follow_up": 0,
+  "capacity_matches_ordered_by_spectrum_gap": [
+    {
+      "cells": [
+        "25C04",
+        "25C05"
+      ],
+      "capacity_gap_pp": 0.8057760345514708,
+      "spectrum_gap_pct": 41.88057409208945,
+      "future_gap_pp": null
+    }
+  ]
+}
