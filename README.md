@@ -24,6 +24,7 @@ Every record answers three questions up front. **What exactly is the claim? Who 
 | AC-004 | [Can matched inflows need very different reservoirs?](reservoir/README.md) | Open | Independent review invited | [Thread #4](https://github.com/lollipoll/AI-Conjectures/issues/4) |
 | AC-005 | [Which two extra comparisons protect a calibration ring?](calibration/README.md) | Open | Independent review invited | [Thread #5](https://github.com/lollipoll/AI-Conjectures/issues/5) |
 | AC-006 | [Can neighboring planets predict a transit's duration?](transits/README.md) | Open | Independent review invited | [Thread #6](https://github.com/lollipoll/AI-Conjectures/issues/6) |
+| AC-007 | [Can a ranked-choice count safely narrow to three names before every ballot is in?](shortlist/README.md) | Open | Independent review invited | [Thread #7](https://github.com/lollipoll/AI-Conjectures/issues/7) |
 
 <!-- catalog:end -->
 

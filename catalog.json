@@ -64,5 +64,16 @@
     "summary": "Neighboring planets sometimes agree on how long a third transit should last. A Kepler pilot supports testing the rule, but only two TESS triples met the quality cuts.",
     "next": "Refit transit durations in independent TESS systems and test how often the neighbors' prediction succeeds.",
     "issue": 6
+  },
+  {
+    "id": "AC-007",
+    "title": "Can a ranked-choice count safely narrow to three names before every ballot is in?",
+    "field": "Electoral systems",
+    "status": "Open",
+    "review": "Independent review invited",
+    "directory": "shortlist",
+    "summary": "With any final 1% of ballots outstanding, first choices can sometimes guarantee a shortlist of two or three. Rankings among those names then determine the winner. In 2023 this worked in 35 of 48 eligible New South Wales districts.",
+    "next": "Score every eligible district in the 2027 New South Wales election against the 70% target and compare each certified winner with the official result.",
+    "issue": 7
   }
 ]
