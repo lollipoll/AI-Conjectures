@@ -75,5 +75,71 @@
     "summary": "With any final 1% of ballots outstanding, first choices can sometimes guarantee a shortlist of two or three. Rankings among those names then determine the winner. In 2023 this worked in 35 of 48 eligible New South Wales districts.",
     "next": "Score every eligible district in the 2027 New South Wales election against the 70% target and compare each certified winner with the official result.",
     "issue": 7
+  },
+  {
+    "id": "AC-008",
+    "title": "How few mutants determine a folding-binding protein?",
+    "field": "Protein biophysics",
+    "status": "Partial proof",
+    "review": "Independent review invited",
+    "directory": "proteins",
+    "summary": "Pairwise mutant scans can miss a protein unfolding cliff by over 90 percentage points. We proved 12 variants are necessary and sufficient at 4 sites and test a quadratic two-pole rule.",
+    "next": "Prove that wild-type, singles, doubles, the all-mutant sequence and its single reversions uniquely determine all 2^n genotypes for every n >= 5, or exhibit a collision.",
+    "issue": 8
+  },
+  {
+    "id": "AC-009",
+    "title": "Can unequal splitting screen more finite specimens?",
+    "field": "Analytical chemistry",
+    "status": "Partial proof",
+    "review": "Independent review invited",
+    "directory": "pooling",
+    "summary": "When destructive assays consume finite sample mass, does unequal continuous pipetting ever beat k equal aliquots? We proved the first two harmonic steps for all well counts.",
+    "next": "Prove that seven finite specimens in three destructive wells cannot exceed separation 1/3 under ray distance, or construct seven continuous recipes that do.",
+    "issue": 9
+  },
+  {
+    "id": "AC-010",
+    "title": "Which story of a building should carry a single damper?",
+    "field": "Structural dynamics",
+    "status": "Partial proof",
+    "review": "Independent review invited",
+    "directory": "damping",
+    "summary": "Without an external skyhook, a passive viscous damper acts between adjacent floors. Ground-story placement won at every height tested up to 23 stories, with optimal viscosity approaching sqrt(3)/2.",
+    "next": "Prove ground-story optimality across all building heights n >= 3, or find an upper story that beats base isolation at a taller prime-power height.",
+    "issue": 10
+  },
+  {
+    "id": "AC-011",
+    "title": "When can pulsed voltage beat steady DC electrolysis?",
+    "field": "Electrochemistry",
+    "status": "Partial proof",
+    "review": "Independent review invited",
+    "directory": "electrolysis",
+    "summary": "Can pulsing electrode voltage ever cut real kWh/kg below steady DC? We proved necessity of a chiral adjacent-step transfer-slope bound, single-electron-step optimality, and both frequency limits.",
+    "next": "Prove steady DC is globally optimal at finite frequency whenever every adjacent step obeys gamma_r (N_tot - n_r) <= gamma_{r+1} N_tot (starting with irreversible N=2 at gamma=(2,1) or 4-PCET OER), or exhibit a certified counterexample.",
+    "issue": 11
+  },
+  {
+    "id": "AC-012",
+    "title": "Can two links at each end carry a perfect qubit as far as you like?",
+    "field": "Quantum networking",
+    "status": "Open",
+    "review": "Independent review invited",
+    "directory": "quantum-wire",
+    "summary": "Can a square grid guarantee a perfect Bell pair between opposite corners whenever the two links at each corner pass the single-copy entanglement test?",
+    "next": "At input Schmidt weight 0.70, test a joint measurement on the four center qubits of a 3 × 3 grid and calculate the output for every branch.",
+    "issue": 12
+  },
+  {
+    "id": "AC-013",
+    "title": "Can four-site squares give a certified equation of state for the doped Hubbard model?",
+    "field": "Condensed matter physics",
+    "status": "Open",
+    "review": "Independent review invited",
+    "directory": "hubbard",
+    "summary": "Starting from isolated four-site squares of strongly repulsive electrons, does turning on inter-square hopping stay a uniform distance from complex partition-function zeros at low temperature?",
+    "next": "Compute the partition-function winding number on the proposed rectangle for an open 2 × 4 window joining two complete squares (largest spin sector dimension 4,900).",
+    "issue": 13
   }
 ]

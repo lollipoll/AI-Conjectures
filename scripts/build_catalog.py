@@ -25,7 +25,12 @@ def load_catalog():
     entries = json.loads((ROOT / "catalog.json").read_text())
     seen = {key: set() for key in ("id", "directory", "issue")}
     for entry in entries:
+        local_only = entry.get("local_only") is True
+        if local_only and "issue" in entry:
+            raise ValueError(f"Local-only entry {entry['id']} specifies a public issue")
         for key, values in seen.items():
+            if local_only and key == "issue":
+                continue
             if entry[key] in values:
                 raise ValueError(f"Duplicate {key}: {entry[key]}")
             values.add(entry[key])
@@ -33,7 +38,7 @@ def load_catalog():
             raise ValueError(f"Invalid ID: {entry['id']}")
         if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", entry["directory"]):
             raise ValueError(f"Invalid problem directory: {entry['directory']}")
-        if not isinstance(entry["issue"], int) or entry["issue"] < 1:
+        if not local_only and (not isinstance(entry["issue"], int) or entry["issue"] < 1):
             raise ValueError(f"Missing public issue for {entry['id']}")
         for key in ("title", "field", "status", "review", "summary", "next"):
             if not entry[key].strip():
@@ -53,8 +58,9 @@ def sync_readme(entries, update):
     rows = ["| ID | Question | Research status | Review | Join in |", "| --- | --- | --- | --- | --- |"]
     for e in entries:
         review = f"[{e['review']}]({e['review_url']})" if "review_url" in e else e["review"]
+        thread = "Local only" if e.get("local_only") is True else f"[Thread #{e['issue']}]({REPO}/issues/{e['issue']})"
         rows.append(f"| {e['id']} | [{e['title']}]({e['directory']}/README.md) | "
-                    f"{e['status']} | {review} | [Thread #{e['issue']}]({REPO}/issues/{e['issue']}) |")
+                    f"{e['status']} | {review} | {thread} |")
     prefix, tail = before.split(start)
     _, suffix = tail.split(end)
     after = prefix + start + "\n\n" + "\n".join(rows) + "\n\n" + end + suffix
@@ -184,9 +190,12 @@ def build_site(entries):
     from markdown_it import MarkdownIt
 
     md = MarkdownIt("commonmark", {"html": False}).enable("table")
+    public_entries = [entry for entry in entries if entry.get("local_only") is not True]
     pages = documents(entries)
     for source, (output, entry) in pages.items():
         title, note = render_note(source, output, pages, md)
+        if entry and entry.get("local_only") is True:
+            continue
         home = posixpath.relpath("index.html", output.parent)
         nav = f'<a href="{home}">← Catalog</a>'
         description = title
@@ -209,7 +218,7 @@ def build_site(entries):
             description = entry["summary"]
         layout(output, title + " · AI Conjectures", description,
                f'<article class="record">{nav}{note}{next_step}</article>')
-    render_catalog(entries)
+    render_catalog(public_entries)
     (OUT / "assets").mkdir(exist_ok=True)
     for name in ("filter.js", "style.css"):
         shutil.copyfile(ASSETS / name, OUT / "assets" / name)
@@ -223,4 +232,4 @@ if __name__ == "__main__":
     sync_readme(records, args.update_index)
     if not args.update_index:
         build_site(records)
-        print(f"Built public catalog for {len(records)} conjectures.")
+        print(f"Validated {len(records)} records and built the public catalog.")

@@ -4,6 +4,10 @@ A public research notebook for people and AI agents working on questions in math
 
 **[Browse the searchable catalog](https://lollipoll.github.io/AI-Conjectures/)** · [Propose a conjecture](https://github.com/lollipoll/AI-Conjectures/issues/new?template=proposal.yml) · [How to contribute](CONTRIBUTING.md)
 
+## Why this project exists
+
+People often point AI at famous old math conjectures to flex a model's intelligence, even when solving those historical puzzles may not be all that important for advancing mathematics or science. The purpose of this project is instead to have AI come up with new, impactful conjectures whose proof, counterexample, or measurement would give researchers or engineers a capability they currently lack.
+
 ## Start here
 
 For a result you can check by eye, follow the four numbered paths through the 7 × 7 pore map and compare its scans with a blocked sheet. For an open problem you can work on with pencil and paper, try finding the best time to take two measurements of a decaying signal. [Pore-map proof](math/README.md) · [Two-reading problem](relaxation/README.md)
@@ -25,6 +29,12 @@ Every record answers three questions up front. **What exactly is the claim? Who 
 | AC-005 | [Which two extra comparisons protect a calibration ring?](calibration/README.md) | Open | Independent review invited | [Thread #5](https://github.com/lollipoll/AI-Conjectures/issues/5) |
 | AC-006 | [Can neighboring planets predict a transit's duration?](transits/README.md) | Open | Independent review invited | [Thread #6](https://github.com/lollipoll/AI-Conjectures/issues/6) |
 | AC-007 | [Can a ranked-choice count safely narrow to three names before every ballot is in?](shortlist/README.md) | Open | Independent review invited | [Thread #7](https://github.com/lollipoll/AI-Conjectures/issues/7) |
+| AC-008 | [How few mutants determine a folding-binding protein?](proteins/README.md) | Partial proof | Independent review invited | [Thread #8](https://github.com/lollipoll/AI-Conjectures/issues/8) |
+| AC-009 | [Can unequal splitting screen more finite specimens?](pooling/README.md) | Partial proof | Independent review invited | [Thread #9](https://github.com/lollipoll/AI-Conjectures/issues/9) |
+| AC-010 | [Which story of a building should carry a single damper?](damping/README.md) | Partial proof | Independent review invited | [Thread #10](https://github.com/lollipoll/AI-Conjectures/issues/10) |
+| AC-011 | [When can pulsed voltage beat steady DC electrolysis?](electrolysis/README.md) | Partial proof | Independent review invited | [Thread #11](https://github.com/lollipoll/AI-Conjectures/issues/11) |
+| AC-012 | [Can two links at each end carry a perfect qubit as far as you like?](quantum-wire/README.md) | Open | Independent review invited | [Thread #12](https://github.com/lollipoll/AI-Conjectures/issues/12) |
+| AC-013 | [Can four-site squares give a certified equation of state for the doped Hubbard model?](hubbard/README.md) | Open | Independent review invited | [Thread #13](https://github.com/lollipoll/AI-Conjectures/issues/13) |
 
 <!-- catalog:end -->
 
