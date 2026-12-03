@@ -1,0 +1,50 @@
+name: Rerun selected research checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'math/**'
+      - 'relaxation/**'
+      - 'reservoir/**'
+      - 'calibration/**'
+      - 'transits/**'
+      - '.github/workflows/reproduce.yml'
+  pull_request:
+    paths:
+      - 'math/**'
+      - 'relaxation/**'
+      - 'reservoir/**'
+      - 'calibration/**'
+      - 'transits/**'
+      - '.github/workflows/reproduce.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check the geometry and enumerate the small pore maps
+        run: |
+          python math/check_tomography.py
+          python math/check_six.py
+          c++ -std=c++20 -O3 math/check_seven.cpp -o "$RUNNER_TEMP/check_seven"
+          "$RUNNER_TEMP/check_seven"
+          python math/check_construction.py
+      - name: Reproduce the two-reading certificate
+        run: python relaxation/verify.py
+      - name: Check the reservoir records
+        run: python reservoir/check_storage.py
+      - name: Check calibration rings with 4, 8, and 16 instruments
+        run: python calibration/check_ring.py 4 8 16
+      - name: Score the bundled transit observations
+        run: python transits/check_durations.py

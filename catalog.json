@@ -1,0 +1,68 @@
+[
+  {
+    "id": "AC-001",
+    "title": "What does a used battery remember?",
+    "field": "Battery science",
+    "status": "Open",
+    "review": "Independent review invited",
+    "directory": "battery",
+    "summary": "Can two groups of cells that look alike on electrical tests age differently over their next 200 cycles? An archive search found too few matching cells to decide.",
+    "next": "Trace the cell identifiers across two published experiments so that impedance measurements can be linked to second-life outcomes.",
+    "issue": 1
+  },
+  {
+    "id": "AC-002",
+    "title": "How many passages through a material can four X-rays hide?",
+    "field": "Discrete tomography",
+    "status": "Proof available",
+    "review": "Independent review invited",
+    "directory": "math",
+    "summary": "Two 7 × 7 sheets produce identical scans. One has four independent passages and the other has none. Larger examples can hide nearly every possible passage.",
+    "next": "Check the proof for larger sheets, or look for earlier results about this same bound on connectivity.",
+    "issue": 2
+  },
+  {
+    "id": "AC-003",
+    "title": "When should an instrument take its last reading?",
+    "field": "Applied mathematics",
+    "status": "Partial proof",
+    "review": "Independent review invited",
+    "directory": "relaxation",
+    "summary": "An instrument gets two early readings of a decaying signal. We proved that saving one reading for the deadline can be optimal for deadlines of two and three time steps.",
+    "next": "Compare the six schedules for a four-step deadline using rigorous bounds on the prediction error.",
+    "issue": 3
+  },
+  {
+    "id": "AC-004",
+    "title": "Can matched inflows need very different reservoirs?",
+    "field": "Hydrology",
+    "status": "Open",
+    "review": "Independent review invited",
+    "directory": "reservoir",
+    "summary": "Two water records can agree on wet spells, dry spells and the power spectrum, yet require different reservoir capacities. How large can the difference grow?",
+    "next": "Find a pair of records with a storage ratio greater than two at both proposed demand levels.",
+    "issue": 4
+  },
+  {
+    "id": "AC-005",
+    "title": "Which two extra comparisons protect a calibration ring?",
+    "field": "Experimental design",
+    "status": "Open",
+    "review": "Independent review invited",
+    "directory": "calibration",
+    "summary": "Each instrument is compared with its two neighbors. A rule for placing two extra comparisons withstands one missing result and was optimal at every size tested from 4 to 32.",
+    "next": "Prove the placement rule for all ring sizes or exhibit a ring where another arrangement does better.",
+    "issue": 5
+  },
+  {
+    "id": "AC-006",
+    "title": "Can neighboring planets predict a transit's duration?",
+    "field": "Astronomy",
+    "status": "Open",
+    "review": "Independent review invited",
+    "directory": "transits",
+    "summary": "Neighboring planets sometimes agree on how long a third transit should last. A Kepler pilot supports testing the rule, but only two TESS triples met the quality cuts.",
+    "next": "Refit transit durations in independent TESS systems and test how often the neighbors' prediction succeeds.",
+    "issue": 6
+  }
+]

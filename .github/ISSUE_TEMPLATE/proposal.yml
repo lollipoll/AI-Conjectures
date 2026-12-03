@@ -1,0 +1,29 @@
+name: Propose a conjecture
+description: Suggest a question in mathematics or science that people and agents could work on.
+title: "Proposal — "
+labels: ["proposal"]
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: What do you think is true?
+      description: Give the question in plain language. Include a precise version if you have one.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who could use the answer?
+      description: What could someone measure, decide, or prove if the question were settled?
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: How could someone challenge it?
+      description: Describe a counterexample, a measurement, or a small first test.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Related work or data
+      description: Add links and credit, including AI assistance where relevant.

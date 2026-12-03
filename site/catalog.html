@@ -1,0 +1,18 @@
+<section class="intro">
+  <div><h1>Research questions you can work on.</h1>
+  <p>Explore conjectures in mathematics and science proposed with AI. Each record describes the question, the evidence so far, and a way to help settle it.</p>
+  <a class="button" href="#catalog">Browse conjectures</a> <a class="secondary" href="$repo/issues/new?template=proposal.yml">Propose a question</a></div>
+  $feature
+</section>
+<section id="catalog" aria-labelledby="catalog-title">
+  <h2 id="catalog-title">Conjecture catalog</h2>
+  <div class="controls" id="filters" hidden>
+    <label>Search<input id="query" type="search" placeholder="Question, field, or ID"></label>
+    <label>Research status<select id="status"><option value="">All statuses</option>$statuses</select></label>
+    <label>Field<select id="field"><option value="">All fields</option>$fields</select></label>
+  </div>
+  <p class="count" id="count" aria-live="polite">$count</p>
+  <div id="entries">$cards</div>
+  <p id="empty" hidden>No conjectures match these filters. <button id="clear" type="button">Clear filters</button></p>
+</section>
+<script src="assets/filter.js" defer></script>

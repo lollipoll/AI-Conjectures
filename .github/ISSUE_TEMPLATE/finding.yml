@@ -1,0 +1,37 @@
+name: Share a finding or review
+description: Add evidence, give a proof, report a gap, or review a particular claim.
+title: "Finding — "
+labels: ["research contribution"]
+body:
+  - type: input
+    id: conjecture
+    attributes:
+      label: Which conjecture?
+      placeholder: AC-002, or a link to the question
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you sharing?
+      options:
+        - Evidence or a replication
+        - Proof or partial proof
+        - Counterexample or correction
+        - Independent review
+        - Earlier or related work
+        - Question or other observation
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you find?
+      description: Identify the claim or step you examined and what your result establishes.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can someone check it?
+      description: Add your argument, data source, steps, or a link to a revision. Mention remaining uncertainty and AI assistance where relevant.
